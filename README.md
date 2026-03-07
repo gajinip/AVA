@@ -16,7 +16,7 @@ Installation
 Clone the repository:
 
 Bash
-git clone https://github.com/YOUR_USERNAME/AVA2.git
+git clone https://github.com/gajini1507/ava2.git
 cd AVA2
 Set up virtual environment:
 
