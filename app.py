@@ -22,10 +22,7 @@ def start():
 @app.route("/logs")
 def logs():
     # This pulls logs that main.py or voice_assistant.py wrote to the shared instance
-    return jsonify({
-        "logs": ava.logs,
-        "mode": ava.mode
-    })
+    return jsonify({"logs":ava.logs})
 
 @app.route("/status")
 def status():

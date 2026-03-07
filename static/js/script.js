@@ -32,13 +32,17 @@ async function updateLogs(){
     }
 }
 
-setInterval(updateLogs,100)
+setInterval(updateLogs,500)
 
 // ================= STATUS CHECK =================
 
 async function updateStatus(){
 
+try{
+
 const res = await fetch("/status")
+if(!res.ok) return
+
 const data = await res.json()
 
 let circle = document.getElementById("voiceCircle")
@@ -57,6 +61,11 @@ circle.classList.add("speaking")
 
 }
 
+}catch(e){
+
+console.log("Status check failed")
+
 }
 
+}
 setInterval(updateStatus,500)

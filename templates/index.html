@@ -4,7 +4,8 @@
 <head>
 
 <title>AVA Assistant</title>
-<link rel="stylesheet" href="/static/css/style.css">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
 
 </head>
 
@@ -13,25 +14,16 @@
 <h1>AVA Assistant</h1>
 
 <!-- Voice Animation Circle -->
+<!-- Voice Animation Ring -->
 <div class="voice-circle" id="voiceCircle">
-    <div class="dot"></div>
-    <div class="dot"></div>
-    <div class="dot"></div>
-    <div class="dot"></div>
-    <div class="dot"></div>
-    <div class="dot"></div>
-    <div class="dot"></div>
-    <div class="dot"></div>
+    <div class="ring"></div>
 </div>
 
 <!-- Logs Box -->
-<div id="logs" class="log-box"></div>
+<div id="logs" class="log-box"> </div>
 
 <!-- Start Button -->
 <button onclick="startAVA()">Start Gesture System</button>
-
-<script src="/static/js/script.js"></script>
-
 </body>
 
 </html>
